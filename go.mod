@@ -2,7 +2,7 @@ module github.com/taigrr/gotify-mcp
 
 go 1.27.5
 
-require github.com/modelcontextprotocol/go-sdk v1.8.0
+require github.com/modelcontextprotocol/go-sdk v1.9.1
 
 require (
 	github.com/google/jsonschema-go v0.4.3 // indirect
